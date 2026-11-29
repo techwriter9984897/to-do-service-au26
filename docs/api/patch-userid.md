@@ -3,6 +3,7 @@
 # vale off
 # tags used by just-the-docs theme
 layout: default
+parent: user resource
 nav_order: 6
 has_children: true
 has_toc: false
@@ -64,8 +65,7 @@ Authentication requirements: HTTPS, valid email, and token
 
 Example error response:
 
-Status code: 422 Unprocessable Content
-
+Status code: 422 `Unprocessable Content`
 
 ```json
 {
@@ -75,3 +75,4 @@ Status code: 422 Unprocessable Content
     "field": "email"
   }
 }
+```
